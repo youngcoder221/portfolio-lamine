@@ -66,10 +66,20 @@ export const skills = {
 
 export const projects: Project[] = [
   {
+    title: "ATS Intelligent - Analyseur de CV par IA",
+    tagline: "Projet de fin d'études Licence 3 — Génie Logiciel",
+    description:
+      "Solution d'évaluation et de matching de candidatures automatisé basée sur la stack MERN couplée à un modèle d'Intelligence Artificielle pour l'extraction de compétences et l'aide à la décision de recrutement.",
+    tags: ["React.js", "Node.js", "Express", "MongoDB", "AI API", "Tailwind CSS"],
+    githubUrl: "https://github.com/youngcoder221/PFC-ATS-ICAGI",
+    liveUrl: "",
+    featured: true, // Seul projet phare pleine largeur
+  },
+  {
     title: "SORA — Sanctuaire Atlantique",
     tagline: "Plateforme hôtelière Quiet Luxury & billetterie immersive",
     description:
-      "Plateforme hôtelière d'exception (v1.0) combinant design éditorial adaptatif sous Tailwind CSS v4, explorateur panoramique inertiel avec Framer Motion/Lenis, et synthèse sonore océanique procédurale via Web Audio API. Conçue sous Next.js 16 et React 19 avec architecture découplée prête pour une extension v2.0 PostgreSQL et paiements transactionnels.",
+      "Plateforme hôtelière d'exception (v1.0) combinant design éditorial sous Tailwind CSS v4, explorateur panoramique inertiel avec Framer Motion/Lenis, et synthèse sonore océanique procédurale via Web Audio API. Conçue sous Next.js 16 et React 19.",
     tags: [
       "Next.js 16",
       "React 19",
@@ -81,23 +91,13 @@ export const projects: Project[] = [
     ],
     githubUrl: "https://github.com/youngcoder221/sora-hotel",
     liveUrl: "https://sora-hotel.vercel.app",
-    featured: true,
-  },
-  {
-    title: "ATS Intelligent - Analyseur de CV par IA",
-    tagline: "Projet de fin d'études Licence 3 — Génie Logiciel",
-    description:
-      "Solution d'évaluation et de matching de candidatures automatisé basée sur la stack MERN couplée à un modèle d'Intelligence Artificielle pour l'extraction de compétences et l'aide à la décision de recrutement.",
-    tags: ["React.js", "Node.js", "Express", "MongoDB", "AI API", "Tailwind CSS"],
-    githubUrl: "https://github.com/youngcoder221/PFC-ATS-ICAGI",
-    liveUrl: "",
-    featured: true,
+    featured: false,
   },
   {
     title: "<DevQuiz /> — Mobile App",
     tagline: "Application mobile offline-first pour développeurs",
     description:
-      "Application mobile (v1.0) sous React Native et Expo Router proposant 6 thèmes techniques, rendu natif de blocs de code monospace et persistance locale des records via AsyncStorage. Architecture isolant données et présentation, compilée en APK Android via EAS Build et préparée pour une v2.0 connectée avec mode défi en ligne.",
+      "Application mobile (v1.0) sous React Native et Expo Router proposant 6 thèmes techniques, rendu natif de blocs de code monospace et persistance locale des records via AsyncStorage. Compilée en APK Android via EAS Build.",
     tags: [
       "React Native",
       "Expo Router",
@@ -108,7 +108,7 @@ export const projects: Project[] = [
     ],
     githubUrl: "https://github.com/youngcoder221/devquiz-app",
     liveUrl: "https://expo.dev/accounts/young_dev/projects/devquiz-app/builds/edbfa479-398e-4087-8277-7cb55c743de2",
-    featured: true,
+    featured: false,
   },
   {
     title: "Application Web de Gestion Scolaire",
