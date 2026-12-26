@@ -107,7 +107,7 @@ export const projects: Project[] = [
       "v1.0",
     ],
     githubUrl: "https://github.com/youngcoder221/devquiz-app",
-    liveUrl: "",
+    liveUrl: "https://expo.dev/accounts/young_dev/projects/devquiz-app/builds/edbfa479-398e-4087-8277-7cb55c743de2",
     featured: true,
   },
   {
